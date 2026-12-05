@@ -209,7 +209,16 @@
     </div>
 
     <!-- Oyunun Motor Mantığı ve JavaScript Kodları -->
-    <script type="module">
+ <script type="module">
+        // Supabase Bağlantısı
+        import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
+
+        const SUPABASE_URL = 'https://buraya-url-gelecek.supabase.co';
+        const SUPABASE_ANON_KEY = 'buraya-anon-key-gelecek';
+
+        const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+        // Oyunun geri kalan kodları burada devam ediyor...
         const GHOST_STORAGE_KEY = 'hizli_yaz_son_oyuncu_hayalet_v1';
         const CAR_COLORS = [
             { name: 'Neon Mavi', hex: '#06b6d4', accent: '#cffafe' },
